@@ -3,7 +3,7 @@
   <nextMetaDataId>4</nextMetaDataId>
   <name>ADT_to_FHIR_Patient</name>
   <description></description>
-  <revision>21</revision>
+  <revision>22</revision>
   <sourceConnector version="4.5.2">
     <metaDataId>0</metaDataId>
     <name>sourceConnector</name>
@@ -472,7 +472,7 @@ channelMap.put(&apos;fhirPatient&apos;, JSON.stringify(patient, null, 2));&#xd;c
           <reattachAttachments>true</reattachAttachments>
         </destinationConnectorProperties>
         <scheme>FILE</scheme>
-        <host>C:/Personal/Suganya/HL7/mirthconnect/FileWriter</host>
+        <host>your directory</host>
         <outputPattern>patient_${mrn}.json</outputPattern>
         <anonymous>true</anonymous>
         <username>anonymous</username>
@@ -933,7 +933,7 @@ return;</undeployScript>
     <metadata>
       <enabled>true</enabled>
       <lastModified>
-        <time>1795798612153</time>
+        <time>1795799771682</time>
         <timezone>America/New_York</timezone>
       </lastModified>
       <pruningSettings>
